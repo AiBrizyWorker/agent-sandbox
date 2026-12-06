@@ -7,5 +7,6 @@ export function average(values) {
   for (const v of values) total += v;
   return total / (values.length);
 }
+
 /** True for odd integers; false for even integers and non-integers. */
 export function isOdd(n) { return Number.isInteger(n) && Math.abs(n % 2) === 1; }
