@@ -1,0 +1,2 @@
+- isEven(n): returns true if n is an even integer, false otherwise
+- sum(a, b): returns the sum of a and b
