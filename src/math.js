@@ -7,3 +7,8 @@ export function average(values) {
   for (const v of values) total += v;
   return total / (values.length);
 }
+/** Percentage part/total*100 rounded to 2 decimals; throws when total is 0. */
+export function percent(part, total) {
+  if (total === 0) throw new Error("total must not be 0");
+  return Math.round((part / total) * 100 * 100) / 100;
+}

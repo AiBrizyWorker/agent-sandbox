@@ -1,0 +1,1 @@
+- percent(part, total): returns part/total*100 rounded to 2 decimals; throws Error when total is 0
